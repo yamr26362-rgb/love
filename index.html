@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>نوّري قمري</title>
+<meta name="claude:search" content="صفحة اعتذار رومانسية بالعامية المصرية. تضغط على خمس نجوم في سما ليلية فيكتمل القمر وتظهر رسالة صلح. موقع مصالحة للحبيبة.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;color-scheme:dark;--sky:#1b1f4b;--deep:#2d2456;--moon:#ffe7a8;--rose:#ff8fa3;--ink:#f7f3ff;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+body{margin:0;min-height:100vh;background:linear-gradient(var(--sky),var(--deep)) fixed;color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;text-align:center;font-size:1.15rem;line-height:1.9;overflow-x:hidden}
+main{max-width:34rem;margin:auto;padding:2rem 1.2rem}
+h1,h2{font-family:'Aref Ruqaa',serif;line-height:1.5;margin:.5rem 0}
+h1{font-size:2.4rem}
+.sky{position:relative;height:20rem}
+.moon{position:absolute;left:50%;top:50%;width:9rem;height:9rem;margin:-4.5rem;border-radius:50%;background:var(--moon);overflow:hidden;transition:box-shadow 1s}
+.moon i{position:absolute;inset:0;border-radius:50%;background:var(--sky);transform:translateX(12%);transition:transform 1s}
+button{font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--moon)}
+.star{position:absolute;background:none;border:0;color:var(--ink);opacity:.55;font-size:2.6rem;padding:.3rem;transition:.4s}
+.star.on{opacity:1;color:var(--moon);transform:scale(1.3)}
+#say{min-height:4.5rem}
+#letter{display:none}
+#letter.show{display:block;animation:up 1.2s}
+.btn{border:2px solid var(--rose);border-radius:2rem;padding:.5rem 1.6rem;margin:.4rem;background:var(--rose);color:#2a1030;font-weight:700}
+.alt{background:none;color:var(--ink)}
+#start{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;justify-content:center;align-items:center;background:var(--sky);padding:1.5rem}
+#start[hidden]{display:none}
+.love p{margin:1.6rem 0}
+#count{font-family:'Aref Ruqaa',serif;font-size:1.8rem;color:var(--moon)}
+a.btn{display:inline-block;text-decoration:none}
+.heart{position:fixed;z-index:6;bottom:-2rem;color:var(--rose);animation:fly 4s ease-in forwards;pointer-events:none}
+@keyframes fly{to{transform:translateY(-110vh) rotate(40deg);opacity:0}}
+@keyframes up{from{opacity:0;transform:translateY(1rem)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.heart{display:none}}
+</style>
+</head>
+<body>
+<div id="start">
+<h1>بسبوسه</h1>
+<p>في حاجة صغيرة معمولة عشانك إنتي بس.</p>
+<button class="btn" id="open">افتحيها</button>
+</div>
+<main>
+<h1 id="title"></h1>
+<p>من ساعة ما زعلتي والقمر بتاعي مطفي. دوسي على النجوم الخمسة ونوّريه.</p>
+<div class="sky" id="sky"><div class="moon" id="moon"><i id="shade"></i></div></div>
+<p id="say" aria-live="polite"></p>
+<section id="letter">
+<h2>أنا آسف بجد</h2>
+<p id="msg"></p>
+<p id="from"></p>
+<p>من يوم 17 / 10 / 2025 وإنتي في حياتي</p>
+<p id="count"></p>
+<p id="bday"></p>
+<div class="love">
+<p>يا بسبوسه، من يوم ما عرفتك وأنا بقيت بستنى رسالتك أكتر من أي حاجة في اليوم.</p>
+<p>بحب اسمك، وبحب إني أقوله، وبحب أكتر لما تردي عليا.</p>
+<p>إنتي الحتة الهادية في يومي لما الدنيا تبقى زحمة.</p>
+<p>لو الفرحة ليها صوت، عندي هيبقى صوت ضحكتك.</p>
+<p>مش عايزك تبقي مبسوطة قدامي بس، عايزك تبقي مرتاحة ومطمنة.</p>
+<p>لسه في أماكن كتير عايز أروحها معاكي، وحكايات كتير عايز أسمعها منك.</p>
+<p>وحتى وإنتي زعلانة، إنتي برضو أحب حد لقلبي.</p>
+<p>بحبك يا بطاطا. النهارده، وبكرة، وكل يوم بعده.</p>
+<h2>عن جمالك</h2>
+<p>جمالك مش بس في ملامحك، ده في الطريقة اللي وشك بينور بيها وإنتي بتحكي عن حاجة بتحبيها.</p>
+<p>عينيكي بتقول كلام أنا ممكن أقعد أقراه بالساعات.</p>
+<p>ضحكتك أحلى حاجة ممكن أشوفها، وبعمل أي حاجة عشان أسمعها.</p>
+<p>حلوة وإنتي متشيكة، وحلوة وإنتي لسه صاحية، وحلوة حتى وإنتي مكشرة في وشي.</p>
+<p>كل مرة ببصلك بحس إني بشوفك لأول مرة.</p>
+<h2>وعن حنيتك</h2>
+<p>حنيتك بتيجي في التفاصيل الصغيرة، في سؤالك عليا وفي خوفك عليا.</p>
+<p>كلمة منك بتهون عليا يوم كامل.</p>
+<p>قلبك أبيض، وعشان كده زعله بيوجعني.</p>
+<p>معاكي بحس إني ينفع أكون على طبيعتي من غير ما أتكسف.</p>
+<p>إنتي الأمان اللي الواحد بيدور عليه، وأنا محظوظ إني لقيته.</p>
+<p>وعايز أكون حنين عليكي زي ما إنتي حنينة عليا، وأكتر.</p>
+</div>
+<div id="ask">
+<button class="btn" id="yes">خلاص سامحتك</button>
+<button class="btn alt" id="no">لسه زعلانة شوية</button>
+</div>
+<p id="reply" aria-live="polite"></p>
+</section>
+</main>
+<script>
+// عدّل هنا
+const HER="بسبوسه", ME="من اللي بيحبك",
+MSG="مش عايز أبرر ولا أكسب النقاش. زعلك غالي عندي، ولو حابة تحكي أنا هسمعك للآخر من غير ما أقاطعك.";
+const reasons=["ضحكتك بتظبط يومي كله.","أنتي أول حد بحب أحكيله أي حاجة.","حنيتك مالهاش زي.","حتى وأنتي مكشرة قمر.","مش متخيل أيامي من غيرك."];
+const $=id=>document.getElementById(id);
+$("title").textContent="يا "+HER;$("msg").textContent=MSG;$("from").textContent=ME;
+const now=new Date();
+const days=Math.max(0,Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2025,9,17))/864e5));
+$("count").textContent="عدد الأيام: "+days+" ♥";
+$("open").onclick=()=>{$("start").hidden=true;hearts(20)};
+const today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+let next=Date.UTC(now.getFullYear(),5,13);
+if(next<today)next=Date.UTC(now.getFullYear()+1,5,13);
+const left=Math.round((next-today)/864e5);
+$("bday").textContent=left===0?"كل سنة وإنتي طيبة يا بطاطا، النهارده أحلى يوم في السنة ♥":"عيد ميلادك 13 / 6، والأيام الباقية عليه: "+left+". وأنا مستنيه من دلوقتي.";
+let lit=0;
+[[8,10],[78,4],[2,62],[80,66],[43,82]].forEach(([x,y],i)=>{
+ const s=document.createElement("button");s.className="star";s.textContent="★";s.setAttribute("aria-label","نجمة "+(i+1));
+ s.style.left=x+"%";s.style.top=y+"%";
+ s.onclick=()=>{
+  $("say").textContent=reasons[i];
+  if(s.classList.contains("on"))return;
+  s.classList.add("on");lit++;
+  $("shade").style.transform="translateX("+(12+lit*18)+"%)";
+  $("moon").style.boxShadow="0 0 "+lit*18+"px var(--moon)";
+  if(lit===5){$("letter").classList.add("show");hearts(15);setTimeout(()=>$("letter").scrollIntoView({behavior:"smooth"}),1200)}
+ };
+ $("sky").appendChild(s);
+});
+function hearts(n){for(let i=0;i<n;i++){const h=document.createElement("span");h.className="heart";h.textContent="♥";h.style.left=Math.random()*95+"%";h.style.fontSize=1+Math.random()*2+"rem";h.style.animationDelay=Math.random()*2+"s";document.body.appendChild(h);setTimeout(()=>h.remove(),6500)}}
+$("yes").onclick=()=>{$("ask").hidden=true;$("reply").textContent="القمر نوّر بجد. كلميني بقى، وحشني صوتك ♥";hearts(50)};
+$("no").onclick=()=>{$("reply").textContent="حقك. خدي وقتك، وأنا مستنيكي ومستعد أسمعك."};
+</script>
+</body>
+</html>
